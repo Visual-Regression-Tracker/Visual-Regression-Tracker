@@ -10,7 +10,7 @@ Open **Profile** from the header menu.
 
 ## API key
 
-Your tests use it to send screenshots.
+Your tests use it to send screenshots. It can also read a build: `GET /builds/:id` with the `apiKey` header.
 
 1. Click the copy button to copy it.
 2. Click **Regenerate** for a new key. CI jobs with the old key stop working.

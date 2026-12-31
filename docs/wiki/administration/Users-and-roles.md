@@ -6,7 +6,7 @@
 |---|---|
 | Admin | Everything an Editor can, plus manage users and roles. |
 | Editor | Approve, reject, undo, edit ignore areas, create projects, change settings. |
-| Guest | View only. New sign-ups start here. Its API key gets HTTP 403. |
+| Guest | View only. New sign-ups start here. Its API key can only [read a build](Profile-and-API-key#api-key); uploading gets HTTP 403. |
 
 The API key your CI uses must belong to an Editor or Admin.
 
