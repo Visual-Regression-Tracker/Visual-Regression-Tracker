@@ -42,7 +42,7 @@ spec:
     spec:
       containers:
       - name: api
-        image: visualregressiontracker/api:6.0.0
+        image: visualregressiontracker/api:6.2.0
         env:
         - name: APP_FRONTEND_URL
           value: <APP_FRONTEND_URL>
@@ -87,7 +87,7 @@ spec:
     spec:
       containers:
       - name: migration
-        image: visualregressiontracker/migration:6.0.0
+        image: visualregressiontracker/migration:6.2.0
         env:
         - name: DATABASE_URL
           value: <DATABASE_URL>
@@ -114,7 +114,7 @@ spec:
     spec:
       containers:
       - name: vrt-frontend
-        image: visualregressiontracker/ui:6.1.0
+        image: visualregressiontracker/ui:6.2.0
         env:
         - name: REACT_APP_API_URL
           value: <REACT_APP_API_URL>
